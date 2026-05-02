@@ -1,0 +1,23 @@
+#include<stdio.h>
+
+int main() {
+    int n, i;
+    double sum = 0.0;
+
+    printf("Enter number of terms: ");
+    scanf("%d", &n);
+
+    for (i = 0; i < n; i++) {
+        if (i % 2 == 0) {
+            sum += 1.0 / (2 * i + 1);
+        } else {
+            sum -= 1.0 / (2 * i + 1);
+        }
+    }
+
+    double pi = 4 * sum;
+
+    printf("Approximate value of pi using %d terms = %.10f\n", n, pi);
+
+    return 0;
+}
